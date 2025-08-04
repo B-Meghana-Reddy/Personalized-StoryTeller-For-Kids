@@ -13,11 +13,11 @@ from google.cloud import texttospeech as tts
 from deep_translator import GoogleTranslator
 
 #  Gemini API 
-API_KEY = 'AIzaSyCtWmjRk5yl36iN3w2TX5opCrwomgAat60'
-GEMINI_API_URL = f'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={API_KEY}'
+API_KEY = '{use your key}'
+GEMINI_API_URL = f'{Use your key}'
 
 # DreamStudio API Key
-STABILITY_API_KEY = 'sk-pR42wkfKeX0BkGt7GGzByWuJoQkmTFWcWOE7JigZqWf2fagk'
+STABILITY_API_KEY = '{use your key}'
 
 #  Send Prompt to Gemini 
 def send_to_gemini(prompt):
@@ -703,4 +703,5 @@ def view_story(request, story_id):
     if story:
         return render(request, 'view_story.html', {"story": story})
     return HttpResponse("Story not found", status=404)
+
 
